@@ -1,0 +1,10 @@
+{
+  "opentowan.options.max_players": "Max Players",
+  "opentowan.options.host_permissions": "Host Permissions",
+  "opentowan.options.friend_requests": "Friend Requests",
+  "opentowan.options.join_requests": "Join Requests",
+  "opentowan.options.auto_accept": "Auto Accept",
+  "opentowan.options.manual_accept": "Manual",
+  "opentowan.options.max_players.invalid": "Enter a value from %s to %s",
+  "opentowan.commands.ban.host": "You cannot ban the host"
+}

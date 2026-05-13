@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.tendoarisu.opentowan.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "BanPlayerCommandsMixin",
+    "CommandsMixin",
+    "FriendJoinHandlerMixin",
+    "IntegratedServerMixin",
+    "MultiplayerOptionsScreenMixin",
+    "PlayerSocialManagerAccessor",
+    "PlayerListMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

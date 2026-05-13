@@ -1,0 +1,10 @@
+{
+  "opentowan.options.max_players": "\u6700\u5927\u4eba\u6570",
+  "opentowan.options.host_permissions": "\u623f\u4e3b\u6743\u9650",
+  "opentowan.options.friend_requests": "\u597d\u53cb\u8bf7\u6c42",
+  "opentowan.options.join_requests": "\u52a0\u5165\u8bf7\u6c42",
+  "opentowan.options.auto_accept": "\u81ea\u52a8\u540c\u610f",
+  "opentowan.options.manual_accept": "\u624b\u52a8\u540c\u610f",
+  "opentowan.options.max_players.invalid": "\u8bf7\u8f93\u5165 %s \u5230 %s",
+  "opentowan.commands.ban.host": "\u4e0d\u80fd\u5c01\u7981\u623f\u4e3b"
+}

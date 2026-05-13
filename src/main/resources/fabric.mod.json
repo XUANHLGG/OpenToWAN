@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "opentowan",
+  "version": "${version}",
+  "name": "OpenToWAN",
+   "description": "A lightweight Fabric client mod designed for Minecraft 26.2-snapshot-7 that makes the vanilla multiplayer experience behave more like a simple standalone server.",
+  "authors": [
+    "TendoArisu"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.tendoarisu.opentowan.client.OpentowanClient"
+    ],
+    "main": [
+      "com.tendoarisu.opentowan.Opentowan"
+    ]
+  },
+  "mixins": [
+    "opentowan.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_dependency_version}"
+  }
+}
